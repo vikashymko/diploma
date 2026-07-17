@@ -1,0 +1,80 @@
+.author-page {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 18px 18px 48px;
+}
+
+.author-page-message {
+  padding: 24px;
+}
+
+.author-hero-card {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 24px;
+  align-items: center;
+
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  padding: 18px 22px;
+
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+}
+
+.author-page-photo,
+.author-page-photo-placeholder {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+}
+
+.author-page-photo {
+  object-fit: cover;
+}
+
+.author-page-photo-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #e5e7eb;
+  color: #374151;
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.author-page-info {
+  min-width: 0;
+}
+
+.author-page-label {
+  display: inline-block;
+  margin-bottom: 6px;
+  color: #008b8b;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.author-page-info h1 {
+  margin: 0 0 10px;
+  font-size: 34px;
+  line-height: 1.15;
+  color: #111827;
+}
+
+.author-page-info p {
+  margin: 0;
+  max-width: 780px;
+  font-size: 15px;
+  line-height: 1.55;
+  color: #374151;
+}
+
+.author-books-grid {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+
+  gap: 16px;
+}

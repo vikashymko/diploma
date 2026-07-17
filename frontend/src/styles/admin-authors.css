@@ -1,0 +1,277 @@
+.admin-author-form {
+  max-width: 900px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  padding: 20px;
+  margin-bottom: 34px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12);
+}
+
+.admin-author-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 150px;
+  gap: 18px;
+  align-items: start;
+}
+
+.admin-author-form input,
+.admin-author-form textarea {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.admin-author-form textarea {
+  height: 110px;
+  resize: vertical;
+}
+
+.admin-author-photo-actions {
+  display: grid;
+  grid-template-columns: 220px 220px;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.upload-author-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.admin-author-preview {
+  width: 150px;
+  height: 160px;
+  border-radius: 16px;
+  background: #f3f4f6;
+  overflow: hidden;
+  color: #6b7280;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 14px;
+}
+
+.admin-author-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.admin-author-suggestions {
+  margin-top: 16px;
+}
+
+.admin-author-suggestions-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.author-photo-card {
+  width: 120px;
+  cursor: pointer;
+  padding: 7px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+}
+
+.author-photo-card.active {
+  border: 2px solid #2563eb;
+  background: #eff6ff;
+}
+
+.author-photo-card img {
+  width: 100%;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 6px;
+}
+
+.author-photo-card small {
+  display: block;
+  color: #667085;
+  font-size: 12px;
+}
+
+.admin-author-form-buttons {
+  display: grid;
+  grid-template-columns: 220px 220px;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.admin-authors-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.admin-authors-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.admin-authors-title h2 {
+  margin: 0;
+  font-size: 20px;
+  color: #111827;
+}
+
+.admin-authors-title span {
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: #f3f4f6;
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.admin-authors-search {
+  width: 360px;
+  height: 42px;
+}
+
+.similar-authors-warning {
+  padding: 14px;
+  margin-bottom: 16px;
+  border: 1px solid #f59e0b;
+  border-radius: 10px;
+  background: #fffbeb;
+}
+
+.similar-authors-warning h3 {
+  margin: 0 0 12px;
+}
+
+.similar-author-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.similar-author-photo {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.similar-author-info {
+  flex: 1;
+}
+
+.similar-author-info p {
+  margin: 0;
+}
+
+.admin-authors-divider {
+  margin: 30px 0;
+}
+
+.admin-authors-list {
+  display: grid;
+  gap: 14px;
+}
+
+.admin-author-card-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.admin-author-card-link:hover {
+  text-decoration: none;
+}
+
+.admin-author-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  padding: 14px;
+
+  background: #ffffff;
+
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.04);
+}
+
+.admin-author-card:hover {
+  background: #f9fafb;
+}
+
+.admin-author-card-photo,
+.admin-author-card-photo-placeholder {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  flex: 0 0 70px;
+}
+
+.admin-author-card-photo {
+  object-fit: cover;
+}
+
+.admin-author-card-photo-placeholder {
+  background: #e5e7eb;
+  color: #6b7280;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 12px;
+  text-align: center;
+}
+
+.admin-author-card-info {
+  flex: 1;
+}
+
+.admin-author-card-info h3 {
+  margin: 0 0 6px;
+}
+
+.admin-author-card-info p {
+  margin: 0;
+  color: #666;
+}
+
+@media (max-width: 700px) {
+  .admin-author-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-author-preview {
+    width: 130px;
+    height: 130px;
+  }
+
+  .admin-author-photo-actions,
+  .admin-author-form-buttons {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 750px) {
+  .admin-authors-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .admin-authors-search {
+    width: 100%;
+  }
+}
+
+.author-hidden-input {
+  display: none;
+}

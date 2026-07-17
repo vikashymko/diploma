@@ -1,0 +1,654 @@
+/* Responsive scale for the whole frontend
+   Breakpoints:
+   1200px — compact desktop / laptop
+   900px  — tablet
+   700px  — mobile
+   560px  — small mobile
+*/
+
+/* Base safety */
+html {
+  overflow-x: hidden;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+}
+
+input,
+select,
+textarea,
+button {
+  max-width: 100%;
+}
+
+.page,
+.book-details-page,
+.author-page,
+.admin-books-page,
+.admin-categories-page,
+.admin-managers-page,
+.manager-orders-page {
+  width: 100%;
+}
+
+/* Tables should scroll instead of breaking the layout */
+.admin-books-table-card,
+.admin-managers-table-card,
+.manager-orders-table-card {
+  overflow-x: auto;
+}
+
+.admin-books-table,
+.admin-managers-table,
+.manager-orders-table {
+  min-width: 760px;
+}
+
+@media (min-width: 1101px) and (max-width: 1300px) {
+  .customer-catalog-layout {
+    grid-template-columns: 240px minmax(0, 1fr) 260px;
+    gap: 18px;
+  }
+
+  .customer-books-area .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .customer-catalog-sidebar .card {
+    padding: 16px;
+  }
+
+  .small-book-card {
+    grid-template-columns: 48px minmax(0, 1fr);
+  }
+
+  .small-book-card-image {
+    width: 48px;
+    height: 70px;
+  }
+}
+
+/* 1200px: laptop scale */
+@media (max-width: 1200px) {
+  .page {
+    padding: 22px;
+  }
+
+  .customer-catalog-layout {
+    grid-template-columns: 240px minmax(0, 1fr);
+  }
+
+  .customer-catalog-sidebar {
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .customer-books-area .grid {
+    grid-template-columns: repeat(2, minmax(210px, 1fr));
+  }
+
+  .catalog-admin-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .catalog-admin-sidebar {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-categories-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .manager-permissions-grid {
+    min-width: 0;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .favorites-books-grid,
+  .similar-books-grid,
+  .author-books-grid {
+    grid-template-columns: repeat(3, minmax(200px, 1fr));
+  }
+}
+
+@media (min-width: 901px) and (max-width: 1100px) {
+  .navbar {
+    grid-template-columns: auto minmax(360px, 1fr) auto;
+    gap: 18px;
+    align-items: center;
+  }
+
+  .navbar-logo {
+    justify-self: start;
+    white-space: nowrap;
+  }
+
+  .navbar-search-form {
+    max-width: 620px;
+    width: 100%;
+    justify-self: center;
+  }
+
+  .navbar-actions {
+    justify-self: end;
+    flex-wrap: nowrap;
+    gap: 12px;
+  }
+}
+
+/* 900px: tablet scale */
+@media (max-width: 900px) {
+  .page {
+    padding: 18px;
+  }
+
+  .card {
+    padding: 16px;
+  }
+
+  .navbar {
+    grid-template-columns: auto minmax(260px, 1fr) auto;
+
+    gap: 16px;
+    padding: 14px 18px;
+
+    align-items: center;
+  }
+
+  .navbar-search-form {
+    width: 100%;
+    max-width: 520px;
+
+    justify-self: center;
+  }
+
+  .navbar-actions {
+    justify-self: end;
+    flex-wrap: nowrap;
+  }
+
+  .admin-layout,
+  .profile-layout,
+  .customer-catalog-layout,
+  .book-page-layout,
+  .cart-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-sidebar {
+    position: static;
+  }
+
+  .customer-catalog-sidebar,
+  .catalog-admin-sidebar {
+    grid-template-columns: 1fr;
+  }
+
+  .customer-catalog-filters {
+    order: 1;
+  }
+
+  .customer-books-area {
+    order: 2;
+  }
+
+  .customer-catalog-sidebar {
+    order: 3;
+  }
+
+  .customer-books-area .grid,
+  .grid,
+  .favorites-books-grid,
+  .similar-books-grid,
+  .author-books-grid {
+    grid-template-columns: repeat(2, minmax(190px, 1fr));
+    gap: 18px;
+  }
+
+  .book-details-cover-section {
+    justify-self: center;
+  }
+
+  .book-purchase-card {
+    position: static;
+  }
+
+  .profile-layout-content,
+  .admin-layout-content {
+    padding: 24px;
+  }
+
+  .profile-form-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .profile-save-button {
+    width: 100%;
+  }
+
+  .admin-books-search,
+  .admin-authors-search,
+  .admin-categories-actions input {
+    width: 100%;
+  }
+
+  .admin-authors-toolbar,
+  .admin-categories-toolbar,
+  .admin-managers-header,
+  .admin-books-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .admin-author-form-grid,
+  .admin-category-form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-author-photo-actions,
+  .admin-author-form-buttons,
+  .admin-book-form-actions,
+  .admin-category-form-buttons,
+  .manager-modal-buttons {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-author-preview {
+    width: 140px;
+    height: 140px;
+  }
+
+  .admin-categories-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cart-item {
+    grid-template-columns: 90px minmax(0, 1fr);
+  }
+
+  .cart-item-quantity,
+  .cart-item-price,
+  .cart-remove-button {
+    grid-column: 2;
+  }
+
+  .cart-item-price {
+    text-align: left;
+  }
+
+  .customer-order-product {
+    grid-template-columns: 70px minmax(0, 1fr);
+  }
+
+  .customer-order-product-total {
+    grid-column: 2;
+  }
+
+  .book-review-form {
+    display: grid;
+    gap: 10px;
+  }
+
+  .book-review-input {
+    width: 100%;
+    margin-right: 0;
+  }
+
+  .review-header,
+  .author-books-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .modal {
+    padding: 20px;
+  }
+}
+
+/* 700px: mobile scale */
+@media (max-width: 700px) {
+  .page {
+    padding: 14px;
+  }
+
+  h1,
+  .customer-catalog-header h1,
+  .admin-books-header h1,
+  .admin-categories-header h1,
+  .admin-managers-header h1,
+  .manager-orders-page h1,
+  .profile-card h1,
+  .book-details-title {
+    font-size: 28px;
+    line-height: 1.2;
+  }
+
+  h2,
+  .profile-form h2,
+  .modal-header h2 {
+    font-size: 22px;
+  }
+
+  .navbar {
+    padding: 12px 14px;
+
+    grid-template-columns: 1fr;
+
+    justify-items: center;
+    text-align: center;
+  }
+
+  .navbar-suggestions {
+    right: 0;
+  }
+
+  .navbar-actions {
+    gap: 12px;
+
+    justify-content: center;
+    width: 100%;
+  }
+
+  .navbar-logo {
+    text-align: center;
+  }
+
+  .navbar-search-form {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .sidebar-link,
+  .sidebar-logout,
+  .admin-sidebar-link,
+  .admin-sidebar-logout,
+  .profile-sidebar-link,
+  .profile-sidebar-logout {
+    padding: 14px 16px;
+  }
+
+  .profile-layout-content,
+  .admin-layout-content,
+  .profile-card,
+  .admin-book-form,
+  .admin-author-form,
+  .admin-categories-card {
+    padding: 18px;
+  }
+
+  .profile-form-grid,
+  .catalog-filter-grid,
+  .checkout-modal-card-row {
+    grid-template-columns: 1fr;
+  }
+
+  .customer-books-area .grid,
+  .grid,
+  .favorites-books-grid,
+  .similar-books-grid,
+  .author-books-grid,
+  .admin-categories-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .book-details-cover-button {
+    width: min(300px, 100%);
+    height: 420px;
+  }
+
+  .book-title-rating-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .book-purchase-actions {
+    grid-template-columns: 1fr 48px;
+  }
+
+  .book-details-favorite-btn {
+    width: 48px;
+    height: 48px;
+    flex-basis: 48px;
+  }
+
+  .cart-item {
+    grid-template-columns: 78px minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .cart-item-image {
+    width: 78px;
+    height: 112px;
+  }
+
+  .cart-item-quantity {
+    flex-wrap: wrap;
+  }
+
+  .customer-order-header,
+  .customer-order-footer {
+    align-items: flex-start;
+  }
+
+  .customer-orders-filter-card {
+    align-items: stretch;
+    flex-direction: column;
+    max-width: none;
+  }
+
+  .order-product-row {
+    grid-template-columns: 64px minmax(0, 1fr);
+  }
+
+  .order-product-row b {
+    grid-column: 2;
+  }
+
+  .order-product-cover,
+  .order-product-cover-placeholder {
+    width: 64px;
+    height: 92px;
+  }
+
+  .admin-category-buttons,
+  .admin-books-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-author-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .admin-author-card-photo,
+  .admin-author-card-photo-placeholder {
+    width: 84px;
+    height: 84px;
+    flex-basis: 84px;
+  }
+
+  .admin-author-card .admin-category-buttons {
+    width: 100%;
+  }
+
+  .manager-permissions-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .manager-orders-filters,
+  .admin-categories-pagination {
+    align-items: stretch;
+  }
+
+  .status-filter {
+    flex: 1 1 auto;
+  }
+
+  .book-cover-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .book-cover-card,
+  .author-photo-card {
+    width: calc(50% - 6px);
+  }
+
+  .modal-overlay {
+    padding: 14px;
+    align-items: flex-start;
+  }
+
+  .modal {
+    width: 100% !important;
+    max-height: calc(100vh - 28px);
+    padding: 18px;
+  }
+
+  .modal-header {
+    align-items: flex-start;
+  }
+
+  .image-preview {
+    max-width: 90vw;
+    max-height: 70vh;
+  }
+
+  .image-preview-controls,
+  .book-image-modal-controls {
+    left: 12px;
+    right: 12px;
+    transform: none;
+    justify-content: center;
+    flex-wrap: wrap;
+    border-radius: 16px;
+  }
+
+  .book-image-modal-overlay {
+    padding: 70px 14px 130px;
+  }
+}
+
+/* 560px: small mobile scale */
+@media (max-width: 560px) {
+  .page {
+    padding: 10px;
+  }
+
+  .card,
+  .profile-layout-content,
+  .admin-layout-content,
+  .profile-card,
+  .admin-book-form,
+  .admin-author-form,
+  .admin-categories-card {
+    border-radius: 14px;
+    padding: 14px;
+  }
+
+  .auth-page {
+    padding: 32px 12px;
+  }
+
+  .auth-card {
+    padding: 22px 18px;
+  }
+
+  .book-details-page,
+  .author-page {
+    padding: 12px 10px 34px;
+  }
+
+  .book-details-cover-button {
+    height: 380px;
+  }
+
+  .book-details-cover {
+    object-fit: contain;
+  }
+
+  .book-purchase-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .book-details-favorite-btn {
+    width: 100%;
+    height: 46px;
+    border-radius: 12px;
+  }
+
+  .cart-item {
+    grid-template-columns: 1fr;
+  }
+
+  .cart-item-image,
+  .cart-item-quantity,
+  .cart-item-price,
+  .cart-remove-button {
+    grid-column: 1;
+  }
+
+  .cart-item-image {
+    width: 96px;
+    height: 138px;
+  }
+
+  .cart-remove-button {
+    justify-self: start;
+  }
+
+  .customer-order-product,
+  .order-product-row {
+    grid-template-columns: 1fr;
+  }
+
+  .customer-order-product-total,
+  .order-product-row b {
+    grid-column: 1;
+  }
+
+  .customer-order-product-image,
+  .customer-order-product-placeholder,
+  .order-product-cover,
+  .order-product-cover-placeholder {
+    width: 84px;
+    height: 120px;
+  }
+
+  .admin-category-form-buttons,
+  .admin-category-buttons,
+  .admin-book-form-actions,
+  .admin-author-form-buttons,
+  .manager-modal-buttons {
+    grid-template-columns: 1fr;
+  }
+
+  .category-icon-picker {
+    flex-wrap: wrap;
+  }
+
+  .book-cover-card,
+  .author-photo-card {
+    width: 100%;
+  }
+
+  .admin-authors-title,
+  .admin-categories-title {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .admin-categories-pagination {
+    flex-wrap: wrap;
+  }
+
+  .book-image-modal-close,
+  .image-preview-close {
+    top: 12px;
+    right: 12px;
+  }
+}

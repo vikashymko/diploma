@@ -1,0 +1,177 @@
+.customer-catalog-page {
+  background: transparent;
+}
+
+.customer-catalog-header {
+  margin-bottom: 24px;
+}
+
+.customer-catalog-header h1 {
+  margin: 0 0 8px;
+  font-size: 40px;
+  color: #111827;
+}
+
+.customer-catalog-header p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 16px;
+}
+
+.customer-catalog-layout {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr) 280px;
+  gap: 24px;
+  align-items: start;
+}
+
+.customer-catalog-filters,
+.customer-catalog-sidebar .card {
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+}
+
+.customer-books-area {
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
+}
+
+.customer-books-area .grid {
+  grid-template-columns: repeat(3, minmax(210px, 1fr));
+  gap: 22px;
+  background: transparent;
+}
+
+.customer-catalog-sidebar {
+  display: grid;
+  gap: 20px;
+  align-self: start;
+}
+
+.filter-section {
+  margin-bottom: 20px;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 18px;
+}
+
+.filter-section-button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 0;
+}
+
+.filter-section-button:hover {
+  background: transparent;
+}
+
+.filter-section-button.opened {
+  margin-bottom: 14px;
+}
+
+.filter-section-button h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.filter-section-button span {
+  font-size: 18px;
+  color: #111827;
+  transition: 0.2s;
+}
+
+.filter-section-button span.opened {
+  transform: rotate(180deg);
+}
+
+.catalog-filter-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  width: 100%;
+}
+
+.catalog-filter-input {
+  width: 100%;
+  box-sizing: border-box;
+  color: #111827;
+  background: white;
+}
+
+.catalog-filter-error {
+  display: block;
+  color: red;
+}
+
+.catalog-filter-checkbox {
+  display: block;
+  margin-bottom: 6px;
+  color: #111827;
+}
+
+.catalog-filter-checkbox input {
+  margin-right: 10px;
+}
+
+.catalog-clear-filters-button {
+  width: 100%;
+}
+
+.catalog-filter-search-input {
+  margin-bottom: 10px;
+}
+
+.catalog-filter-genre-list {
+  max-height: 220px;
+  overflow-y: auto;
+
+  display: grid;
+  gap: 8px;
+
+  padding-right: 4px;
+}
+
+.catalog-filter-empty {
+  margin: 4px 0 0;
+
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.rating-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.catalog-admin-sidebar {
+  display: grid;
+  gap: 20px;
+  align-self: start;
+}
+
+.catalog-sidebar-books {
+  display: grid;
+  gap: 10px;
+}
+
+.catalog-admin-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 24px;
+  align-items: start;
+}
+
+.rating-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}

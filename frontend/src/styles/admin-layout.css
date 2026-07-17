@@ -1,0 +1,52 @@
+.admin-layout {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.admin-sidebar {
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+
+  position: sticky;
+  top: 88px;
+}
+
+.admin-sidebar-header {
+  padding: 20px 22px;
+  border-bottom: 1px solid #d1d5db;
+  background: #f9fafb;
+}
+
+.admin-sidebar-title {
+  margin: 0;
+  font-size: 20px;
+  color: #111827;
+}
+
+.admin-sidebar-link.active {
+  background: #eff6ff;
+  font-weight: 700;
+}
+
+.admin-layout-content {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 32px;
+  min-height: 500px;
+  overflow: hidden;
+}
+
+@media (max-width: 900px) {
+  .admin-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-sidebar {
+    position: static;
+  }
+}
